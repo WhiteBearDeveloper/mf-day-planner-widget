@@ -22,6 +22,7 @@
   "homepage": "https://github.com/WhiteBearDeveloper/mf-day-planner-widget#readme",
   "dependencies": {
     "@reduxjs/toolkit": "^2.16.0",
+    "@whitebeardeveloper/ui": "^0.10.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-redux": "^9.3.1"
@@ -29,6 +30,7 @@
   "devDependencies": {
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
+    "@whitebeardeveloper/contracts": "npm:@WhiteBearDeveloper/contracts@^0.2.0",
     "css-loader": "^7.1.5",
     "html-webpack-plugin": "^5.6.8",
     "sass": "^1.108.2",
